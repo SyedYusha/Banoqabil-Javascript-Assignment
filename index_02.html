@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>My Javascript Bano Qabil Assignment # 01 </h1>
+    <script>
+        
+function containsJavaScript() {
+    const sentence = "Hello, welcome to JavaScript!";
+    const word = "JavaScript";
+    const result = sentence.includes(word);
+    console.log(`Does the string "${sentence}" contain the word "${word}"?`, result);
+    return result;
+}
+containsJavaScript();
+console.log(''); ty
+
+
+function toUpperCase() {
+    const str = "hello world";
+    const result = str.toUpperCase();
+    console.log(`The uppercase version of "${str}" is:`, result);
+    return result;
+}
+toUpperCase();
+console.log('');
+
+
+function trimSpaces() {
+    const str = " Learn JS ";
+    const result = str.trim();
+    console.log(`The string with trimmed spaces from "${str}" is:`, result);
+    return result;
+}
+trimSpaces();
+console.log('');
+
+
+function compareIgnoreCase() {
+    const str1 = "React";
+    const str2 = "react";
+    const result = str1.toLowerCase() === str2.toLowerCase();
+    console.log(`Is "${str1}" equal to "${str2}" (case-insensitive)?`, result);
+    return result;
+}
+compareIgnoreCase();
+console.log('');
+
+
+function countVowels() {
+    const str = "JavaScript is fun";
+    const vowels = "aeiouAEIOU";
+    let count = 0;
+    for (let i = 0; i < str.length; i++) {
+        if (vowels.includes(str[i])) {
+            count++;
+        }
+    }
+    console.log(`The number of vowels in "${str}" is:`, count);
+    return count;
+}
+countVowels();
+console.log('');
+
+
+function extractDomain() {
+    const email = "user@example.com";
+    const atIndex = email.indexOf('@');
+    const result = email.substring(atIndex + 1);
+    console.log(`The domain from "${email}" is:`, result);
+    return result;
+}
+extractDomain();
+console.log('');
+
+
+function getGreeting(hour) {
+    if (hour < 12) {
+        return "Good morning";
+    } else if (hour >= 12 && hour < 18) {
+        return "Good afternoon";
+    } else {
+        return "Good evening";
+    }
+}
+const currentHour = new Date().getHours();
+console.log(`For the hour ${currentHour}, the greeting is:`, getGreeting(currentHour));
+console.log('');
+
+
+function checkPasswordStrength(password) {
+    const isLengthValid = password.length >= 8;
+    let hasNumber = false;
+    for (let i = 0; i < password.length; i++) {
+        if (!isNaN(parseInt(password[i]))) {
+            hasNumber = true;
+            break;
+        }
+    }
+    const result = isLengthValid && hasNumber ? "Strong" : "Weak";
+    console.log(`The password "${password}" is:`, result);
+    return result;
+}
+checkPasswordStrength("myPassword1");   
+
+
+function replaceSpacesWithHyphens() {
+    const str = "Learn JavaScript step by step";
+    const result = str.replace(/ /g, '-');
+    console.log(`The hyphenated string is:`, result);
+    return result;
+}
+replaceSpacesWithHyphens();
+console.log('');
+
+
+const stringToCheck = "Frontend";
+const firstLetter = stringToCheck[0];
+const targetLetter = "F";
+
+let doesStartWithF;
+
+if (firstLetter === targetLetter) {
+    doesStartWithF = "Yes, it starts with 'F'.";
+} else {
+    doesStartWithF = "No, it does not start with 'F'.";
+}
+
+console.log(`Does "${stringToCheck}" start with "F"?`, doesStartWithF);
+console.log('');
+
+    </script>
+</body>
+</html>
